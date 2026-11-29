@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="100%" height="110" role="img" aria-labelledby="shivayFooterTitle">
+  <title id="shivayFooterTitle">Shivay Awasthi — Profile Footer</title>
+  <defs>
+    <linearGradient id="shivayFooterBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10070C"/>
+      <stop offset="50%" stop-color="#190B12"/>
+      <stop offset="100%" stop-color="#451126"/>
+    </linearGradient>
+    <linearGradient id="shivayFooterWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#451126" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#C77B9B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#701A3D" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="shivayFooterClip">
+      <rect x="0" y="0" width="1200" height="110" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#shivayFooterClip)">
+    <rect width="1200" height="110" fill="url(#shivayFooterBg)"/>
+    <path d="M 0 38 Q 300 14 600 38 T 1200 38" fill="none" stroke="url(#shivayFooterWave)" stroke-width="1.6">
+      <animate attributeName="d" values="M 0 38 Q 300 14 600 38 T 1200 38;M 0 38 Q 300 58 600 38 T 1200 38;M 0 38 Q 300 14 600 38 T 1200 38" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <text x="600" y="68" text-anchor="middle" fill="#E5B5C7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" letter-spacing="3">BUILDING SECURE, INTELLIGENT SYSTEMS  •  SHIVAY AWASTHI</text>
+    <rect x="1" y="1" width="1198" height="108" rx="13" ry="13" fill="none" stroke="#701A3D" stroke-width="1" stroke-opacity="0.7"/>
+  </g>
+</svg>
