@@ -1,123 +1,122 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="340" role="img" aria-labelledby="shivayHeroTitle shivayHeroDesc">
-  <title id="shivayHeroTitle">Shivay Awasthi — CS and Data Science Engineer</title>
-  <desc id="shivayHeroDesc">Burgundy-themed animated developer profile banner for Shivay Awasthi featuring technical grid lines, orbital geometry, and glowing accents.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Shivay Awasthi — Engineering intelligence. Hardening systems.</title>
+  <desc id="hero-desc">CS and Data Science Engineer, AI and Full-Stack Developer, Security-Conscious Builder. B.Tech in Computer Science (Data Science) at MPEC Kanpur.</desc>
+
   <defs>
-    <linearGradient id="shivayBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#10070C"/>
-      <stop offset="48%" stop-color="#190B12"/>
-      <stop offset="100%" stop-color="#451126"/>
-    </linearGradient>
-
-    <radialGradient id="shivayGlowLeft" cx="22%" cy="35%" r="55%">
-      <stop offset="0%" stop-color="#701A3D" stop-opacity="0.55"/>
-      <stop offset="55%" stop-color="#451126" stop-opacity="0.2"/>
-      <stop offset="100%" stop-color="#10070C" stop-opacity="0"/>
-      <animate attributeName="cx" values="20%;28%;20%" dur="14s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="32%;42%;32%" dur="14s" repeatCount="indefinite"/>
+    <radialGradient id="hero-bg" cx="72%" cy="38%" r="80%">
+      <stop offset="0" stop-color="#2A0E1B"/>
+      <stop offset=".55" stop-color="#190B12"/>
+      <stop offset="1" stop-color="#10070C"/>
     </radialGradient>
-
-    <radialGradient id="shivayGlowRight" cx="82%" cy="62%" r="48%">
-      <stop offset="0%" stop-color="#C77B9B" stop-opacity="0.24"/>
-      <stop offset="50%" stop-color="#701A3D" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#10070C" stop-opacity="0"/>
-      <animate attributeName="cx" values="82%;75%;82%" dur="16s" repeatCount="indefinite"/>
+    <radialGradient id="hero-light-a" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#701A3D" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
     </radialGradient>
-
-    <linearGradient id="shivayLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#451126" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#C77B9B" stop-opacity="0.9"/>
-      <stop offset="55%" stop-color="#E5B5C7" stop-opacity="1"/>
-      <stop offset="80%" stop-color="#701A3D" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#451126" stop-opacity="0"/>
+    <radialGradient id="hero-light-b" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#C77B9B" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#C77B9B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hero-name-grad" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="540" y2="0">
+      <stop offset="0" stop-color="#F8F0F3"/>
+      <stop offset=".55" stop-color="#E5B5C7"/>
+      <stop offset="1" stop-color="#C77B9B"/>
     </linearGradient>
-
-    <linearGradient id="shivaySweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C77B9B" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#F8F0F3" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#C77B9B" stop-opacity="0"/>
+    <linearGradient id="hero-sheen" gradientUnits="userSpaceOnUse" x1="-260" y1="0" x2="-40" y2="0">
+      <stop offset="0" stop-color="#F8F0F3" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#FFFFFF" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#F8F0F3" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;760 0;760 0" keyTimes="0;.35;1" dur="8s" begin="3s" repeatCount="indefinite"/>
     </linearGradient>
-
-    <pattern id="shivayTechGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#C77B9B" stroke-width="0.6" stroke-opacity="0.09"/>
-      <circle cx="0" cy="0" r="1" fill="#E5B5C7" fill-opacity="0.14"/>
+    <linearGradient id="hero-rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C77B9B" stop-opacity="0"/>
+      <stop offset=".2" stop-color="#E5B5C7"/>
+      <stop offset=".75" stop-color="#701A3D"/>
+      <stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="hero-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#C77B9B" stroke-opacity=".07"/>
     </pattern>
-
-    <filter id="shivaySoftGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <filter id="hero-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-
-    <clipPath id="shivayFrameClip">
-      <rect x="0" y="0" width="1200" height="340" rx="16" ry="16"/>
-    </clipPath>
+    <clipPath id="hero-clip"><rect width="1200" height="480" rx="22"/></clipPath>
   </defs>
 
-  <g clip-path="url(#shivayFrameClip)">
-    <!-- Base surfaces -->
-    <rect width="1200" height="340" fill="url(#shivayBgGrad)"/>
-    <rect width="1200" height="340" fill="url(#shivayTechGrid)"/>
-    <rect width="1200" height="340" fill="url(#shivayGlowLeft)"/>
-    <rect width="1200" height="340" fill="url(#shivayGlowRight)"/>
+  <style>
+    .hr-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .hr-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .hr-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .hr-in { animation: hr-in 1.2s cubic-bezier(.16,1,.3,1) both; }
+    .hr-d1 { animation-delay: .15s; } .hr-d2 { animation-delay: .35s; } .hr-d3 { animation-delay: .55s; } .hr-d4 { animation-delay: .75s; }
+    .hr-draw { stroke-dasharray: 900; stroke-dashoffset: 900; animation: hr-draw 2.2s cubic-bezier(.65,0,.35,1) .4s forwards; }
+    @keyframes hr-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @keyframes hr-draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .hr-in { animation: none; }
+      .hr-draw { animation: none; stroke-dashoffset: 0; }
+    }
+  </style>
 
-    <!-- Subtle moving light sweep -->
-    <rect x="-420" y="0" width="420" height="340" fill="url(#shivaySweepGrad)" transform="skewX(-18)">
-      <animate attributeName="x" values="-420;1500" dur="11s" repeatCount="indefinite"/>
-    </rect>
+  <g clip-path="url(#hero-clip)">
+    <rect width="1200" height="480" fill="url(#hero-bg)"/>
+    <rect width="1200" height="480" fill="url(#hero-grid)"/>
 
-    <!-- Restrained orbital geometry on right -->
-    <g transform="translate(970 170)" opacity="0.88">
-      <circle r="118" fill="none" stroke="#701A3D" stroke-width="1" stroke-dasharray="4 7"/>
-      <circle r="86" fill="none" stroke="#C77B9B" stroke-width="1" stroke-opacity="0.45"/>
-      <ellipse rx="134" ry="44" fill="none" stroke="#E5B5C7" stroke-width="0.9" stroke-opacity="0.32" transform="rotate(-22)"/>
-      <ellipse rx="134" ry="44" fill="none" stroke="#C77B9B" stroke-width="0.8" stroke-opacity="0.22" transform="rotate(28)"/>
+    <circle cx="880" cy="210" r="340" fill="url(#hero-light-a)">
+      <animate attributeName="cx" values="880;920;880" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="280" cy="340" r="260" fill="url(#hero-light-b)">
+      <animate attributeName="cy" values="340;300;340" dur="16s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Orbital motif on right -->
+    <g transform="translate(950 240)" opacity=".9">
+      <circle r="165" fill="none" stroke="#701A3D" stroke-width="1" stroke-dasharray="4 8"/>
+      <circle r="122" fill="none" stroke="#C77B9B" stroke-opacity=".42" stroke-width="1"/>
+      <circle r="78" fill="none" stroke="#E5B5C7" stroke-opacity=".22" stroke-width="1" stroke-dasharray="2 6"/>
+      <ellipse rx="188" ry="62" fill="none" stroke="#E5B5C7" stroke-opacity=".28" stroke-width="1" transform="rotate(-24)"/>
+      <ellipse rx="188" ry="62" fill="none" stroke="#C77B9B" stroke-opacity=".18" stroke-width="1" transform="rotate(28)"/>
       <g>
-        <circle cx="86" cy="0" r="4" fill="#E5B5C7" filter="url(#shivaySoftGlow)"/>
+        <circle cx="122" cy="0" r="4.5" fill="#F8F0F3" filter="url(#hero-glow)"/>
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
       </g>
       <g>
-        <circle cx="-118" cy="0" r="3" fill="#C77B9B"/>
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="32s" repeatCount="indefinite"/>
+        <circle cx="-165" cy="0" r="3.5" fill="#C77B9B"/>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="34s" repeatCount="indefinite"/>
       </g>
-      <circle r="5" fill="#F8F0F3" fill-opacity="0.9"/>
-      <circle r="14" fill="none" stroke="#C77B9B" stroke-width="1" stroke-opacity="0.5"/>
+      <circle r="6" fill="#F8F0F3"/>
+      <circle r="16" fill="none" stroke="#C77B9B" stroke-opacity=".5"/>
     </g>
 
-    <!-- Animated signal path -->
-    <path d="M 72 268 C 210 268, 250 244, 380 244 L 690 244 C 760 244, 795 268, 880 268"
-          fill="none" stroke="url(#shivayLineGrad)" stroke-width="2"
-          stroke-dasharray="900" stroke-dashoffset="0" filter="url(#shivaySoftGlow)">
-      <animate attributeName="stroke-dashoffset" values="900;0" dur="2.4s" fill="freeze"/>
-    </path>
-
-    <!-- Kicker badge -->
-    <g transform="translate(72 72)">
-      <rect x="0" y="0" width="236" height="28" rx="14" fill="#190B12" stroke="#701A3D" stroke-width="1"/>
+    <!-- Kicker -->
+    <g class="hr-in hr-d1" transform="translate(64 78)">
+      <rect width="268" height="28" rx="14" fill="#190B12" stroke="#C77B9B" stroke-opacity=".35"/>
       <circle cx="16" cy="14" r="3.5" fill="#E5B5C7">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;.35;1" dur="2.5s" repeatCount="indefinite"/>
       </circle>
-      <text x="30" y="18.5" fill="#E5B5C7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2">SHIVAY1510 • KANPUR</text>
+      <text class="hr-mono" x="30" y="18" font-size="11" letter-spacing="2.2" fill="#E5B5C7">SHIVAY1510 · KANPUR</text>
     </g>
 
-    <!-- Name & Role -->
-    <text x="72" y="156" fill="#F8F0F3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="54" font-weight="700" letter-spacing="1.5">SHIVAY AWASTHI</text>
-    <text x="74" y="194" fill="#E5B5C7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" font-weight="500" letter-spacing="0.7">CS &amp; Data Science Engineer  •  AI &amp; Full-Stack Developer  •  AppSec</text>
-    <text x="74" y="224" fill="#C77B9B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="0.4">Multi-LLM Systems  |  React.js &amp; Flask  |  Java &amp; MySQL  |  AWS Cloud</text>
+    <!-- Name -->
+    <g class="hr-in hr-d2">
+      <text class="hr-serif" x="64" y="196" font-size="72" font-weight="300" letter-spacing="-1.5" fill="url(#hero-name-grad)">Shivay Awasthi</text>
+      <text class="hr-serif" x="64" y="196" font-size="72" font-weight="300" letter-spacing="-1.5" fill="url(#hero-sheen)" opacity=".45">Shivay Awasthi</text>
+    </g>
 
-    <!-- Glowing underline -->
-    <rect x="72" y="242" width="320" height="3" rx="1.5" fill="url(#shivayLineGrad)" filter="url(#shivaySoftGlow)">
-      <animate attributeName="width" values="140;340;320" dur="3.2s" fill="freeze"/>
-    </rect>
+    <!-- Subtitle -->
+    <g class="hr-in hr-d3">
+      <text class="hr-serif" x="66" y="250" font-size="26" font-style="italic" font-weight="300" fill="#E5B5C7">Engineering intelligence. Hardening systems.</text>
+      <text class="hr-sans" x="66" y="294" font-size="16" fill="#B6A3AC">CS &amp; Data Science Engineer  ·  AI &amp; Full-Stack Developer  ·  AppSec</text>
+    </g>
 
-    <!-- Corner registration marks -->
-    <path d="M 24 44 L 24 24 L 44 24" fill="none" stroke="#C77B9B" stroke-width="1.2" stroke-opacity="0.45"/>
-    <path d="M 1156 24 L 1176 24 L 1176 44" fill="none" stroke="#C77B9B" stroke-width="1.2" stroke-opacity="0.45"/>
-    <path d="M 24 296 L 24 316 L 44 316" fill="none" stroke="#C77B9B" stroke-width="1.2" stroke-opacity="0.45"/>
-    <path d="M 1156 316 L 1176 316 L 1176 296" fill="none" stroke="#C77B9B" stroke-width="1.2" stroke-opacity="0.45"/>
+    <!-- Rule -->
+    <path class="hr-draw" d="M64 334 H690" stroke="url(#hero-rule)" stroke-width="1.5" filter="url(#hero-glow)"/>
 
-    <!-- Outer frame border -->
-    <rect x="1" y="1" width="1198" height="338" rx="15" ry="15" fill="none" stroke="#701A3D" stroke-width="1.2" stroke-opacity="0.75"/>
+    <!-- Bottom telemetry strip -->
+    <g class="hr-in hr-d4 hr-mono" font-size="11.5" letter-spacing="1.6" fill="#C77B9B">
+      <text x="64" y="376">MPEC KANPUR · B.TECH CS (DATA SCIENCE) · CLASS OF 2028</text>
+      <text x="64" y="404" fill="#B6A3AC">MULTI-LLM APPS  ·  FLASK APPSEC  ·  JAVA + MYSQL  ·  AWS CLOUD</text>
+    </g>
+
+    <rect x=".5" y=".5" width="1199" height="479" rx="21.5" fill="none" stroke="#C77B9B" stroke-opacity=".2"/>
   </g>
 </svg>

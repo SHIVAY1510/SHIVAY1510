@@ -1,117 +1,64 @@
-<p align="center">
-  <img src="./assets/shivay-hero.svg" alt="Shivay Awasthi — CS & Data Science Engineer, AI & Full-Stack Developer" width="100%" />
-</p>
+<a href="https://github.com/SHIVAY1510/Portfolio">
+  <img src="assets/shivay-hero.svg" width="100%" alt="Shivay Awasthi — CS & Data Science Engineer, AI & Full-Stack Developer, AppSec. Engineering intelligence. Hardening systems.">
+</a>
 
 <p align="center">
-  <a href="https://github.com/SHIVAY1510/Portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-SHIVAY%20%E2%80%A2%20THE%20SERIES-451126?style=for-the-badge&logo=githubpages&logoColor=F8F0F3" alt="Portfolio Repository" />
-  </a>
-  <a href="https://www.linkedin.com/in/shivay-awasthi-6558063b8/">
-    <img src="https://img.shields.io/badge/LinkedIn-Shivay%20Awasthi-190B12?style=for-the-badge&logo=linkedin&logoColor=E5B5C7" alt="LinkedIn" />
-  </a>
-  <a href="mailto:shivayawasthi02@gmail.com">
-    <img src="https://img.shields.io/badge/Email-shivayawasthi02%40gmail.com-701A3D?style=for-the-badge&logo=gmail&logoColor=F8F0F3" alt="Email" />
-  </a>
-  <a href="https://github.com/SHIVAY1510/Leetcode">
-    <img src="https://img.shields.io/badge/DSA-LeetCode%20%26%20HackerRank-10070C?style=for-the-badge&logo=leetcode&logoColor=C77B9B" alt="DSA Repository" />
-  </a>
+  <a href="https://github.com/SHIVAY1510/Portfolio"><img src="https://img.shields.io/badge/Portfolio-SHIVAY_%E2%80%A2_THE_SERIES-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=githubpages" alt="Portfolio repository"></a>
+  <a href="https://www.linkedin.com/in/shivay-awasthi-6558063b8/"><img src="https://img.shields.io/badge/LinkedIn-shivay--awasthi-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0Y4RjBGMyIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjhaTTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTNaTTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDVaTTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMFoiLz48L3N2Zz4=" alt="LinkedIn profile"></a>
+  <a href="https://github.com/SHIVAY1510/Leetcode"><img src="https://img.shields.io/badge/DSA-LeetCode_%26_HackerRank-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=leetcode" alt="DSA repository"></a>
+  <a href="mailto:shivayawasthi02@gmail.com"><img src="https://img.shields.io/badge/Email-shivayawasthi02@gmail.com-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=gmail" alt="Email shivayawasthi02@gmail.com"></a>
 </p>
 
----
+<img src="assets/title-about.svg" width="100%" alt="01 About — Hello, I'm Shivay.">
+<img src="assets/about-intro.svg" width="100%" alt="About Shivay Awasthi: B.Tech CS (Data Science) at MPEC Kanpur, 2024 to 2028. Team CodeHack across 11+ hackathons. Shipped Social Media Analyzer, AI-Based Phishing URL Detection, AI Risk Manager, and Banking Management System.">
 
-### About Me
+<img src="assets/title-recognition.svg" width="100%" alt="02 Recognition — Proof, on the record.">
+<img src="assets/achievement-motif.svg" width="100%" alt="Smart India AI Agent Hackathon AshnaAI, Hack-The-Den 2026 Social Media Analyzer, CODE BUILD 1.0 Round 2, VARCHASVA AlgoCoach, ISB Pitch-A-Thon, 11+ competitions as Team CodeHack, B.Tech 67.34% through 4th Sem.">
 
-I am a **B.Tech Computer Science (Data Science)** undergraduate at **Maharana Pratap Engineering College (MPEC), Kanpur** (Class of 2028), focused on building **multi-LLM web applications**, **security-hardened ML backends**, and **Java & SQL desktop systems**.
+<img src="assets/title-work.svg" width="100%" alt="03 Selected work — Systems, shipped.">
 
-- **Currently Building:** Browser-based **AI Risk Manager** for real-time payment-intent detection and **Electricity Bill Management System** (Java OOP + MySQL).
-- **Cloud & AI Focus:** Preparing for **AWS Certified Cloud Practitioner (CLF-C02)** and exploring applied Generative AI and application security.
-- **Open To:** Internships in AI/ML or Full-Stack Development, hackathons (with **Team CodeHack**), and open-source collaborations.
+<a href="https://github.com/SHIVAY1510/Social-Media-Trend-Analyzer"><img src="assets/project-social-analyzer.svg" width="100%" alt="Social Media Analyzer: React.js + Flask + Anthropic, Gemini, and Groq API switching. Presented at Hack-The-Den 2026."></a>
+<p align="center">
+  <a href="https://github.com/SHIVAY1510/Social-Media-Trend-Analyzer"><img src="https://img.shields.io/badge/Repository-Social_Media_Analyzer-451126?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="Social Media Analyzer repository"></a>
+</p>
 
----
+<a href="https://github.com/SHIVAY1510/AI-Based-Phishing-Detection-System"><img src="assets/project-phishing-detector.svg" width="100%" alt="AI-Based Phishing URL Detection: Python Flask ML backend hardened with credential isolation, input validation, CSRF protection, and rate limiting."></a>
+<p align="center">
+  <a href="https://github.com/SHIVAY1510/AI-Based-Phishing-Detection-System"><img src="https://img.shields.io/badge/Repository-Phishing_URL_Detection-451126?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="Phishing URL Detection repository"></a>
+</p>
 
-### Education
+<a href="https://github.com/SHIVAY1510/AI-Risk-Manager"><img src="assets/project-ai-risk.svg" width="100%" alt="AI Risk Manager: Browser-based payment-intent detection and AI system risk monitoring."></a>
+<p align="center">
+  <a href="https://github.com/SHIVAY1510/AI-Risk-Manager"><img src="https://img.shields.io/badge/Repository-AI_Risk_Manager-451126?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="AI Risk Manager repository"></a>
+</p>
 
-| Program | Institution | Timeline / Status |
-| :--- | :--- | :--- |
-| **B.Tech — Computer Science (Data Science)** | Maharana Pratap Engineering College (MPEC), Kanpur | 2024 – 2028 (67.34% through 4th Sem) |
-| **Class XII (CBSE)** | Scholar Mission School, Kanpur | Completed (65.8%) |
-| **Class X (CBSE)** | S G N D Sikh Academy, Kanpur | Completed (69.4%) |
+<a href="https://github.com/SHIVAY1510/Bank-Management-System"><img src="assets/project-banking-system.svg" width="100%" alt="Banking Management System: Java Swing OOP desktop banking application backed by MySQL via JDBC."></a>
+<p align="center">
+  <a href="https://github.com/SHIVAY1510/Bank-Management-System"><img src="https://img.shields.io/badge/Repository-Banking_Management_System-451126?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=github" alt="Banking Management System repository"></a>
+</p>
 
----
+<img src="assets/title-toolkit.svg" width="100%" alt="04 Toolkit — The tools I reach for.">
+<img src="assets/tech-constellation.svg" width="100%" alt="Tech stack: Java, Python, JavaScript, SQL, Generative AI, Anthropic, Gemini, Groq, Scikit-learn, React.js, Flask, FastAPI, MySQL, PostgreSQL, AWS EC2 S3 IAM, CSRF, Rate Limiting, Git, GitHub, Eclipse.">
 
-### Selected Projects
-
-| Project | Summary & Engineering Highlights | Tech Stack | Repository |
-| :--- | :--- | :--- | :--- |
-| **Social Media Analyzer** | Full-stack content analytics app evolved from a single HTML prototype into a decoupled frontend/backend with dynamic LLM provider switching across quota limits; presented at **Hack-The-Den 2026**. | `React.js` `Flask` `Anthropic API` `Gemini API` `Groq API` | [Social-Media-Trend-Analyzer](https://github.com/SHIVAY1510/Social-Media-Trend-Analyzer) |
-| **AI-Based Phishing URL Detection** | Machine learning URL classification system served via Flask; audited and hardened against credential exposure, unsafe ML inputs, missing CSRF protection, and missing API rate limiting. | `Python` `Flask` `Scikit-learn` `PostgreSQL` `AppSec` | [AI-Based-Phishing-Detection-System](https://github.com/SHIVAY1510/AI-Based-Phishing-Detection-System) |
-| **AI Risk Manager** | Platform and browser-based tooling exploring AI risk assessment, compliance mapping, and real-time payment-intent detection *(In Progress)*. | `React` `Vite` `Tailwind CSS` `JavaScript` | [AI-Risk-Manager](https://github.com/SHIVAY1510/AI-Risk-Manager) |
-| **Banking Management System** | OOP desktop banking application with account creation, login, and transaction workflows backed by MySQL via JDBC; resolved third-party JAR classpath and driver issues. | `Java` `Swing` `JDBC` `MySQL` | [Bank-Management-System](https://github.com/SHIVAY1510/Bank-Management-System) |
-| **SHIVAY — THE SERIES (Portfolio)** | Interactive streaming-inspired developer portfolio site built with React, TypeScript, Vite, Tailwind CSS, Framer Motion, and Lenis. | `TypeScript` `React 18` `Vite 6` `Tailwind CSS` | [Portfolio](https://github.com/SHIVAY1510/Portfolio) |
-| **DSA Solutions** | Data Structures & Algorithms practice solutions in Java covering arrays, strings, recursion, and graphs. | `Java` `DSA` | [Leetcode](https://github.com/SHIVAY1510/Leetcode) |
-
----
-
-### Achievements & Hackathons
-
-- **Smart India AI Agent Hackathon** — Built the **AshnaAI** agentic platform.
-- **Hack-The-Den 2026** — Presented the full-stack **Social Media Analyzer** live.
-- **CODE BUILD 1.0 (Co Build)** — Selected for **Round 2**.
-- **VARCHASVA** — Built **AlgoCoach**, a personalized DSA practice recommender.
-- **ISB Pitch-A-Thon (Rajasthan AI Builders)** — Pitched an AI-powered waste management app concept.
-- **AMD Developer Hackathon (lablab.ai)** — Built a Hybrid Token-Efficient LLM Routing Agent.
-- **Competitions (Team CodeHack / Individual)** — Competed in *The Black-Box Protocol: Stage 02 – System Matrix* (TECHhelp4U), *Build With Bharat 2.0* (CodeVerse PPT round), *Adobe University Hackathon* (Round 1), *HP Power Lab 2.0* (Round 1), *Tata Imagination Challenge 2026*, and *CodeBidz* at Neev Fest.
-
-### Certifications
-
-- **AWS Cloud Practitioner Essentials** *(AWS)* — EC2, S3, IAM, pricing models, and Shared Responsibility Model *(CLF-C02 Prep)*.
-- **Fundamentals of Generative AI** *(AWS)* — Foundational training on generative AI concepts and workflows.
-
----
-
-### Technical Skills
-
-| Category | Technologies & Practices |
-| :--- | :--- |
-| **Languages** | `Java` · `Python` · `JavaScript` · `SQL` |
-| **Web & Backend** | `React.js` · `Flask` · `FastAPI` · `HTML5` · `CSS3` · `JSX` |
-| **AI / ML & APIs** | `Generative AI` · `Scikit-learn` · `Anthropic API` · `Gemini API` · `Groq API` |
-| **Databases** | `MySQL` · `PostgreSQL` |
-| **Cloud & AppSec** | `AWS (EC2, S3, IAM)` · `CSRF Protection` · `Rate Limiting` · `Environment Config` |
-| **CS & Tooling** | `DSA (Java & Python)` · `Git` · `GitHub` · `Eclipse` · `VS Code` |
-
----
-
-### GitHub Activity & Statistics
+<img src="assets/title-commits.svg" width="100%" alt="05 Commit log — A year of building.">
+<img src="assets/contribution-snake.svg" width="100%" alt="Animated snake eating Shivay Awasthi's real public GitHub contributions over the past year. Re-rendered daily.">
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/701A3D/SHIVAY1510" alt="Shivay Awasthi's GitHub Contribution Heatmap" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=SHIVAY1510&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=190B12&title_color=E5B5C7&text_color=B6A3AC&icon_color=C77B9B&custom_title=GitHub%20at%20a%20glance" width="400" alt="GitHub stats for SHIVAY1510">
 </p>
+
+<img src="assets/title-certifications.svg" width="100%" alt="06 Certifications — Cloud and AI, verified.">
+<img src="assets/certifications.svg" width="100%" alt="Certifications: AWS Cloud Practitioner Essentials (CLF-C02 Prep) and AWS Fundamentals of Generative AI.">
+
+<img src="assets/title-connect.svg" width="100%" alt="07 Connect — Let's build something real.">
 
 <p align="center">
-  <a href="https://github.com/SHIVAY1510">
-    <img src="https://github-readme-stats.vercel.app/api?username=SHIVAY1510&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=10070C&title_color=E5B5C7&text_color=F8F0F3&icon_color=C77B9B" alt="Shivay Awasthi GitHub Stats" height="175" />
-  </a>
-  <a href="https://github.com/SHIVAY1510">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHIVAY1510&layout=compact&langs_count=8&hide_border=true&bg_color=10070C&title_color=E5B5C7&text_color=F8F0F3&icon_color=C77B9B" alt="Top Languages" height="175" />
-  </a>
+  <a href="mailto:shivayawasthi02@gmail.com"><img src="https://img.shields.io/badge/Email-shivayawasthi02@gmail.com-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=gmail" alt="Email shivayawasthi02@gmail.com"></a>
+  <a href="https://www.linkedin.com/in/shivay-awasthi-6558063b8/"><img src="https://img.shields.io/badge/LinkedIn-shivay--awasthi-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0Y4RjBGMyIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjhaTTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTNaTTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDVaTTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMFoiLz48L3N2Zz4=" alt="LinkedIn profile"></a>
+  <a href="https://github.com/SHIVAY1510/Leetcode"><img src="https://img.shields.io/badge/DSA-LeetCode_%26_HackerRank-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=leetcode" alt="DSA repository"></a>
+  <a href="https://github.com/SHIVAY1510/Portfolio"><img src="https://img.shields.io/badge/Portfolio-SHIVAY_%E2%80%A2_THE_SERIES-701A3D?style=for-the-badge&labelColor=190B12&logoColor=F8F0F3&logo=githubpages" alt="Portfolio repository"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/SHIVAY1510">
-    <img src="https://streak-stats.demolab.com/?user=SHIVAY1510&hide_border=true&background=10070C&ring=C77B9B&fire=E5B5C7&currStreakLabel=E5B5C7&sideLabels=F8F0F3&currStreakNum=F8F0F3&sideNums=F8F0F3&dates=C77B9B" alt="GitHub Streak Stats" />
-  </a>
-</p>
-
----
-
-### Connect
-
-- **GitHub:** [github.com/SHIVAY1510](https://github.com/SHIVAY1510)
-- **Portfolio Repo:** [github.com/SHIVAY1510/Portfolio](https://github.com/SHIVAY1510/Portfolio)
-- **LinkedIn:** [linkedin.com/in/shivay-awasthi-6558063b8](https://www.linkedin.com/in/shivay-awasthi-6558063b8/)
-- **Email:** [shivayawasthi02@gmail.com](mailto:shivayawasthi02@gmail.com)
-
-<p align="center">
-  <img src="./assets/shivay-footer.svg" alt="Building secure, intelligent systems — Shivay Awasthi" width="100%" />
-</p>
+<a href="https://github.com/SHIVAY1510/Portfolio">
+  <img src="assets/shivay-footer.svg" width="100%" alt="Shivay — Building secure, intelligent systems.">
+</a>
