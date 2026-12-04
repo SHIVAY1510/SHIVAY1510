@@ -48,7 +48,7 @@
 </p>
 
 <img src="assets/title-certifications.svg" width="100%" alt="06 Certifications — Cloud and AI, verified.">
-<img src="assets/certifications.svg" width="100%" alt="Certifications: AWS Cloud Practitioner Essentials (CLF-C02 Prep) and AWS Fundamentals of Generative AI.">
+<img src="assets/certifications.svg" width="100%" alt="Certifications: AWS Cloud Practitioner Essentials (CLF-C02 Prep), AWS Fundamentals of Generative AI, and SkillEcted Java Beginner to MNC-Ready Developer Webinar (29 Nov 2026, ID: 6XVRTXDW).">
 
 <img src="assets/title-connect.svg" width="100%" alt="07 Connect — Let's build something real.">
 
