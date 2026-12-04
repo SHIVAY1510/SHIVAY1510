@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="238" viewBox="0 0 495 238" role="img" aria-label="GitHub stats for SHIVAY1510">
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="28" y="176" width="439" height="8" rx="4"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="494" height="237" rx="16" fill="#190B12" stroke="#451126"/>
+  <text x="28" y="36" fill="#E5B5C7" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" font-weight="700">GitHub at a glance</text>
+  <text x="467" y="36" text-anchor="end" fill="#C77B9B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">@SHIVAY1510</text>
+  <line x1="28" y1="48" x2="467" y2="48" stroke="#451126" stroke-width="1"/>
+  
+    <g transform="translate(28, 76)">
+      <svg x="0" y="-13" width="15" height="15" viewBox="0 0 24 24" fill="#C77B9B">
+        <path d="M12 2L14.8 8.5L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.5L12 2Z"/>
+      </svg>
+      <text x="24" y="-1" fill="#B6A3AC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="500">Total Contributions (1y)</text>
+      <text x="439" y="-1" text-anchor="end" fill="#F8F0F3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">395</text>
+    </g>
+    <g transform="translate(28, 101)">
+      <svg x="0" y="-13" width="15" height="15" viewBox="0 0 24 24" fill="#C77B9B">
+        <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5V5.5Zm2.5 11.5H18V5H6.5a.5.5 0 0 0-.5.5v11.54c.16-.03.33-.04.5-.04Z"/>
+      </svg>
+      <text x="24" y="-1" fill="#B6A3AC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="500">Public Repositories</text>
+      <text x="439" y="-1" text-anchor="end" fill="#F8F0F3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">7</text>
+    </g>
+    <g transform="translate(28, 126)">
+      <svg x="0" y="-13" width="15" height="15" viewBox="0 0 24 24" fill="#C77B9B">
+        <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+      </svg>
+      <text x="24" y="-1" fill="#B6A3AC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="500">Total Stars Earned</text>
+      <text x="439" y="-1" text-anchor="end" fill="#F8F0F3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">0</text>
+    </g>
+    <g transform="translate(28, 151)">
+      <svg x="0" y="-13" width="15" height="15" viewBox="0 0 24 24" fill="#C77B9B">
+        <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3Zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3Zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5Zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5Z"/>
+      </svg>
+      <text x="24" y="-1" fill="#B6A3AC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="500">Followers</text>
+      <text x="439" y="-1" text-anchor="end" fill="#F8F0F3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">1</text>
+    </g>
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="28" y="176" width="189" height="8" fill="#E5B5C7"/><rect x="217" y="176" width="127" height="8" fill="#F8F0F3"/><rect x="344" y="176" width="61" height="8" fill="#A12556"/><rect x="405" y="176" width="62" height="8" fill="#C77B9B"/>
+  </g>
+  
+    <g transform="translate(28, 202)">
+      <circle cx="4" cy="-4" r="4" fill="#E5B5C7"/>
+      <text x="13" y="0" fill="#B6A3AC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">JavaScript 43%</text>
+    </g>
+    <g transform="translate(258, 202)">
+      <circle cx="4" cy="-4" r="4" fill="#F8F0F3"/>
+      <text x="13" y="0" fill="#B6A3AC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Java 29%</text>
+    </g>
+    <g transform="translate(28, 221)">
+      <circle cx="4" cy="-4" r="4" fill="#A12556"/>
+      <text x="13" y="0" fill="#B6A3AC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Jupyter Notebook 14%</text>
+    </g>
+    <g transform="translate(258, 221)">
+      <circle cx="4" cy="-4" r="4" fill="#C77B9B"/>
+      <text x="13" y="0" fill="#B6A3AC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">TypeScript 14%</text>
+    </g>
+</svg>
