@@ -14,14 +14,14 @@
         <path d="M12 2L14.8 8.5L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.5L12 2Z"/>
       </svg>
       <text x="24" y="-1" fill="#B6A3AC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="500">Total Contributions (1y)</text>
-      <text x="439" y="-1" text-anchor="end" fill="#F8F0F3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">500</text>
+      <text x="439" y="-1" text-anchor="end" fill="#F8F0F3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">505</text>
     </g>
     <g transform="translate(28, 101)">
       <svg x="0" y="-13" width="15" height="15" viewBox="0 0 24 24" fill="#C77B9B">
         <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5V5.5Zm2.5 11.5H18V5H6.5a.5.5 0 0 0-.5.5v11.54c.16-.03.33-.04.5-.04Z"/>
       </svg>
       <text x="24" y="-1" fill="#B6A3AC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="500">Public Repositories</text>
-      <text x="439" y="-1" text-anchor="end" fill="#F8F0F3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">7</text>
+      <text x="439" y="-1" text-anchor="end" fill="#F8F0F3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700">8</text>
     </g>
     <g transform="translate(28, 126)">
       <svg x="0" y="-13" width="15" height="15" viewBox="0 0 24 24" fill="#C77B9B">
